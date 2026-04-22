@@ -1,0 +1,1 @@
+# SCRABSTORE.md
